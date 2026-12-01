@@ -1,4 +1,4 @@
-# Awesome Nowcasting
+# Nowcast-Almanac
 
 A curated list of datasets, papers, and author-released code for **radar-based precipitation nowcasting**. The focus is on forecasts at 0–3 h, with selected longer-lead studies that connect radar nowcasting to multimodal short-range forecasting.
 
